@@ -15,3 +15,17 @@ h1 {
 .highlight {
   color: red;
 }
+
+#news_item_2 {
+  background-color: green;
+  font-size: 1.5em;
+}
+
+#news_item_2 a {
+  color: white;
+}
+
+.news-items .highlight {
+  font-size: 1.5em;
+  background-color: yellow;
+}
